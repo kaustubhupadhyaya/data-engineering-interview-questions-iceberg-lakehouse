@@ -1,4 +1,4 @@
-# Study notes: distributed analytics and the lakehouse
+# data-engineering-interview-questions-iceberg-lakehouse
 
 Eight self-contained HTML pages on the storage and query layer of a modern analytics platform. They cover the same material from first principles, with worked sizing, failure drills and short answer scripts.
 
